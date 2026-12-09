@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source="https://github.com/selim13/docker-ssh-traefik-tunnel" \
     org.opencontainers.image.description="SSH tunnel server that exposes forwarded ports as HTTP/HTTPS subdomains through Traefik" \
